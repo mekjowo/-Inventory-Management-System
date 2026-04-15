@@ -1,0 +1,19 @@
+# Database credentials — never commit real credentials
+config/database.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE folders
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP logs and cache
+*.log
+*.cache
+
+# XAMPP / local server files
+/logs/
