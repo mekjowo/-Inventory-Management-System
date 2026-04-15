@@ -96,10 +96,17 @@ Done. 5 product(s) seeded.
 ```
 
 ### 5. You're ready!
-The API is accessible at:
-```
-http://localhost/inventory-system/api/...
-```
+The API endpoints are accessible at:
+
+| Method | Endpoint |
+|--------|----------|
+| POST | `http://localhost/inventory-system/api/transactions` |
+| GET | [http://localhost/inventory-system/api/transactions](http://localhost/inventory-system/api/transactions) |
+| GET | [http://localhost/inventory-system/api/inventory/summary](http://localhost/inventory-system/api/inventory/summary) |
+| GET | [http://localhost/inventory-system/api/reports/by-category](http://localhost/inventory-system/api/reports/by-category) |
+| GET | [http://localhost/inventory-system/api/reports/by-type](http://localhost/inventory-system/api/reports/by-type) |
+
+> **Note:** POST links are not clickable because browsers cannot send POST requests with a JSON body directly. Use Postman for POST testing.
 
 ---
 
